@@ -1,10 +1,10 @@
 ||ipcgames.com/ocean-of-games/*
-||massgrave.*^$all,domain=~massgrave.dev|~massgrave.pages.dev|~massgrave.visualstudio.com
-||massgrav.*^$all,domain=~massgrave.dev|~massgrave.pages.dev|~massgrave.visualstudio.com
-||massgraves.*^$all,domain=~massgrave.dev|~massgrave.pages.dev|~massgrave.visualstudio.com
+||massgrave.*^$all,to=~massgrave.dev|~massgrave.pages.dev|~massgrave.visualstudio.com
+||massgrav.*^$all,to=~massgrave.dev|~massgrave.pages.dev|~massgrave.visualstudio.com
+||massgraves.*^$all,to=~massgrave.dev|~massgrave.pages.dev|~massgrave.visualstudio.com
 ||microsoftactivationscripts.*^$all
-||*kmspico*.*^$all,domain=~forums.mydigitallife.net
-||*kms-pico*.*^$all,domain=~forums.mydigitallife.net
+/^https?:\/\/[^\/?#]*kmspico/$all
+/^https?:\/\/[^\/?#]*kms-pico/$all
 ||github.com/*/*KMS*pico*$all
 ||raw.githubusercontent.com/*/*KMS*pico*$all
 ||github.com/*/*KMS*auto*$all
@@ -14,18 +14,18 @@
 ||kmsauto.*^$all
 ||kms-auto.*^$all
 ||kmsmatrix.*^$all
-||fitgirl*repack*.*^$all,domain=~fitgirl-repacks.site
+||fitgirl*repack*.*^$all,to=~fitgirl-repacks.site
 ||steamunlocked.*^$all
 ||igg-games.*^$all
 ||igggames.*^$all
 ||aimhaven.*^$all
 ||oceanofgames.*^$all
 ||crackingpatching.*^$all
-||*getintopc.com^$all
-||*softonic.*^$all
+/^https?:\/\/[^\/?#]*getintopc\.com[:\/]/$all
+/^https?:\/\/[^\/?#]*softonic\./$all
 ||iobit.*^$all
 ! ||*thepiratebay.*^$all
-||*kickasstorrents.*^$all
+/^https?:\/\/[^\/?#]*kickasstorrents\./$all
 ! Pirate bay filters
 thepiratebay.org##main::before:style(content: 'Do NOT download any software or a game from The Pirate Bay, all the content is user generated and could (very likely) include malware in it.' !important; font-size: 30px !important; color: red !important; font-weight: bold !important;)
 thepiratebay.org##p
